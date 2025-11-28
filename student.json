@@ -1,0 +1,202 @@
+[
+  {
+    "first_name": "Alice",
+    "last_name": "Johnson",
+    "email": "alice.johnson@example.com",
+    "gender": "Female",
+    "class": 10,
+    "marks": 84,
+    "passing": true,
+    "img": "https://randomuser.me/api/portraits/women/1.jpg"
+  },
+  {
+    "first_name": "Bob",
+    "last_name": "Smith",
+    "email": "bob.smith@example.com",
+    "gender": "Male",
+    "class": 9,
+    "marks": 72,
+    "passing": true,
+    "img": "https://randomuser.me/api/portraits/men/2.jpg"
+  },
+  {
+    "first_name": "Clara",
+    "last_name": "Williams",
+    "email": "clara.williams@example.com",
+    "gender": "Female",
+    "class": 11,
+    "marks": 55,
+    "passing": false,
+    "img": "https://randomuser.me/api/portraits/women/3.jpg"
+  },
+  {
+    "first_name": "David",
+    "last_name": "Brown",
+    "email": "david.brown@example.com",
+    "gender": "Male",
+    "class": 12,
+    "marks": 91,
+    "passing": true,
+    "img": "https://randomuser.me/api/portraits/men/4.jpg"
+  },
+  {
+    "first_name": "Ella",
+    "last_name": "Davis",
+    "email": "ella.davis@example.com",
+    "gender": "Female",
+    "class": 8,
+    "marks": 63,
+    "passing": true,
+    "img": "https://randomuser.me/api/portraits/women/5.jpg"
+  },
+  {
+    "first_name": "Frank",
+    "last_name": "Miller",
+    "email": "frank.miller@example.com",
+    "gender": "Male",
+    "class": 10,
+    "marks": 47,
+    "passing": false,
+    "img": "https://randomuser.me/api/portraits/men/6.jpg"
+  },
+  {
+    "first_name": "Grace",
+    "last_name": "Wilson",
+    "email": "grace.wilson@example.com",
+    "gender": "Female",
+    "class": 9,
+    "marks": 78,
+    "passing": true,
+    "img": "https://randomuser.me/api/portraits/women/7.jpg"
+  },
+  {
+    "first_name": "Henry",
+    "last_name": "Moore",
+    "email": "henry.moore@example.com",
+    "gender": "Male",
+    "class": 11,
+    "marks": 88,
+    "passing": true,
+    "img": "https://randomuser.me/api/portraits/men/8.jpg"
+  },
+  {
+    "first_name": "Isabella",
+    "last_name": "Taylor",
+    "email": "isabella.taylor@example.com",
+    "gender": "Female",
+    "class": 12,
+    "marks": 95,
+    "passing": true,
+    "img": "https://randomuser.me/api/portraits/women/9.jpg"
+  },
+  {
+    "first_name": "Jack",
+    "last_name": "Anderson",
+    "email": "jack.anderson@example.com",
+    "gender": "Male",
+    "class": 8,
+    "marks": 52,
+    "passing": false,
+    "img": "https://randomuser.me/api/portraits/men/10.jpg"
+  },
+  {
+    "first_name": "Katherine",
+    "last_name": "Thomas",
+    "email": "katherine.thomas@example.com",
+    "gender": "Female",
+    "class": 9,
+    "marks": 81,
+    "passing": true,
+    "img": "https://randomuser.me/api/portraits/women/11.jpg"
+  },
+  {
+    "first_name": "Liam",
+    "last_name": "Jackson",
+    "email": "liam.jackson@example.com",
+    "gender": "Male",
+    "class": 10,
+    "marks": 69,
+    "passing": true,
+    "img": "https://randomuser.me/api/portraits/men/12.jpg"
+  },
+  {
+    "first_name": "Mia",
+    "last_name": "White",
+    "email": "mia.white@example.com",
+    "gender": "Female",
+    "class": 11,
+    "marks": 58,
+    "passing": false,
+    "img": "https://randomuser.me/api/portraits/women/13.jpg"
+  },
+  {
+    "first_name": "Noah",
+    "last_name": "Harris",
+    "email": "noah.harris@example.com",
+    "gender": "Male",
+    "class": 12,
+    "marks": 93,
+    "passing": true,
+    "img": "https://randomuser.me/api/portraits/men/14.jpg"
+  },
+  {
+    "first_name": "Olivia",
+    "last_name": "Martin",
+    "email": "olivia.martin@example.com",
+    "gender": "Female",
+    "class": 8,
+    "marks": 67,
+    "passing": true,
+    "img": "https://randomuser.me/api/portraits/women/15.jpg"
+  },
+  {
+    "first_name": "Paul",
+    "last_name": "Lee",
+    "email": "paul.lee@example.com",
+    "gender": "Male",
+    "class": 9,
+    "marks": 49,
+    "passing": false,
+    "img": "https://randomuser.me/api/portraits/men/16.jpg"
+  },
+  {
+    "first_name": "Quinn",
+    "last_name": "Walker",
+    "email": "quinn.walker@example.com",
+    "gender": "Female",
+    "class": 10,
+    "marks": 76,
+    "passing": true,
+    "img": "https://randomuser.me/api/portraits/women/17.jpg"
+  },
+  {
+    "first_name": "Ryan",
+    "last_name": "Hall",
+    "email": "ryan.hall@example.com",
+    "gender": "Male",
+    "class": 11,
+    "marks": 82,
+    "passing": true,
+    "img": "https://randomuser.me/api/portraits/men/18.jpg"
+  },
+  {
+    "first_name": "Sophia",
+    "last_name": "Allen",
+    "email": "sophia.allen@example.com",
+    "gender": "Female",
+    "class": 12,
+    "marks": 97,
+    "passing": true,
+    "img": "https://randomuser.me/api/portraits/women/19.jpg"
+  },
+  {
+    "first_name": "Thomas",
+    "last_name": "Young",
+    "email": "thomas.young@example.com",
+    "gender": "Male",
+    "class": 8,
+    "marks": 61,
+    "passing": true,
+    "img": "https://randomuser.me/api/portraits/men/20.jpg"
+  }
+]

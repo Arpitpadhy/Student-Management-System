@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Directory</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Student Directory</h1>
+    <div class="actions">
+      <input
+        id="searchInput"
+        type="text"
+        placeholder="Search by first name, last name, or email"
+        aria-label="Search students"
+      />
+      <button id="searchBtn">Search</button>
+    </div>
+  </header>
+
+  <section class="controls">
+    <div class="button-row">
+      <button data-sort="az">Sort A → Z</button>
+      <button data-sort="za">Sort Z → A</button>
+      <button data-sort="marks">Sort by marks</button>
+      <button data-sort="passing">Show passing</button>
+      <button data-sort="class">Sort by class</button>
+      <button data-sort="gender">Sort by gender</button>
+    </div>
+  </section>
+
+  <main id="tables">
+    <!-- Default single table goes here -->
+    <section id="tableDefault" class="table-section">
+      <h2>All students</h2>
+      <div class="table-wrap">
+        <table id="studentsTable" class="data-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Gender</th>
+              <th>Class</th>
+              <th>Marks</th>
+              <th>Passing</th>
+              <th>Email</th>
+            </tr>
+          </thead>
+          <tbody id="studentsBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Gender split mode -->
+    <section id="tableGender" class="table-section hidden">
+      <h2>Female students</h2>
+      <div class="table-wrap">
+        <table id="femaleTable" class="data-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Gender</th>
+              <th>Class</th>
+              <th>Marks</th>
+              <th>Passing</th>
+              <th>Email</th>
+            </tr>
+          </thead>
+          <tbody id="femaleBody"></tbody>
+        </table>
+      </div>
+
+      <h2>Male students</h2>
+      <div class="table-wrap">
+        <table id="maleTable" class="data-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Gender</th>
+              <th>Class</th>
+              <th>Marks</th>
+              <th>Passing</th>
+              <th>Email</th>
+            </tr>
+          </thead>
+          <tbody id="maleBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <small>© Student Directory</small>
+  </footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
